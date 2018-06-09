@@ -1,5 +1,3 @@
-### Welcome to the sphinx[Q] wiki!
-
 ## Tags
 
 Here are some tags that can be used in the code as comments and it will be automatically parsed and included in the documents.
