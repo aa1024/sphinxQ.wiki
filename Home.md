@@ -33,7 +33,7 @@ or
 
 ![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/desc.png)
 
-@function
+### @function
 
 Name of the function displayed as document section title. The rest of the content will be displayed as a paragraph. 
 
@@ -42,7 +42,7 @@ Name of the function displayed as document section title. The rest of the conten
 
 ![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/function.png)
 
-@code
+### @code
 
 Literal code block to be displayed on the generated documents.
 
@@ -50,7 +50,7 @@ Literal code block to be displayed on the generated documents.
 
 ![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/code.png)
 
-@eval
+### @eval
 
 The code after this tag will be executed and output will be shown on the generated document.
 
@@ -58,55 +58,67 @@ The code after this tag will be executed and output will be shown on the generat
 
 ![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/eval.png)
 
-@param
+### @param
 
 Input Parameter to the function
-/#    @param x  Input Parameter x   
-/#    @param y  Input Parameter y   
 
+    /# @param x  Input Parameter x   
+    /# @param y  Input Parameter y   
 
-@return
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/param.png)
+
+### @return
 
 The output returned by the function
 
-/#    @return int sum of x & y
+    /# @return int sum of x & y
 
-@header
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/return.png)
+
+### @header
 
 Table header; the columns can be defined using a pipe (e.g. Col1|Col2|Col3). It can be used with or without schema tag.
 
-/#    @header Key|Type|Required|Default|Desc
+    /# @header Key|Type|Required|Default|Desc
 
-@row
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/header.png)
+
+### @row
 
 Table row; cells are | (pipe) separated.
 
-/#    @row    startDate|date|0b|.z.d|Start Date  (if null or not provided, will be set as current date)
-/#    @row    endDate|date|0b|startDate|End Date (if null or not provided, will be set as start date)
+    /# @row    startDate|date|0b|.z.d|Start Date  (if null or not provided, will be set as current date)
+    /# @row    endDate|date|0b|startDate|End Date (if null or not provided, will be set as start date)
 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/row.png)
 
-@todo
+### @todo
 
 Something to be done
 
     /# @todo Change the function name?
 
-@schema
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/todo.png)
+
+### @schema
 
 To specify a schema definition, the formatting of this tag is similar to the @function tag; should be used with @header and @row
 
-/# @schema tab
-/# @header Column Name|Type|Desc
-/# @row d |date  |Trade Date
-/# @row t |time  |Trade Time
+    /# @schema tab
+    /# @header Column Name|Type|Desc
+    /# @row d |date  |Trade Date
+    /# @row t |time  |Trade Time
 
-@toggle 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/schema.png)
+
+### @toggle 
 Show/Hide the contents.
 
-/# @toggle Calculate the sum
+    /# @toggle Calculate the sum
 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/toggle.png)
 
-@bullet
+### @bullet
 
 The content followed by this tag will be displayed as a bullet point in the documentation.
 
@@ -115,22 +127,29 @@ The content followed by this tag will be displayed as a bullet point in the docu
     /# @bullet Italics test
     .unittest.assert[`.rest.i; enlist "italics" ;"*italics*"];
 
-@error
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/bullet.png)
+
+### @error
 
 To Display an error message explicitly. The same formatting is used to report an error while processing the tags.
 
+    /# @error Throws an error when an input is not numerical 
 
-@see
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/error.png)
+
+### @see
 
     /# @see  lib-str
 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/see.png)
 
-@tags
+### @tags
 
 It can be used to define the keywords that can be found by browsing.
 
-/# @package lib
-/# @name rest Sphinx-ReST helper functions to generate the ReST documents.
-/# @tags sphinx
+    /# @package lib
+    /# @name rest Sphinx-ReST helper functions to generate the ReST documents.
+    /# @tags sphinx
 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/tags.png)
 
