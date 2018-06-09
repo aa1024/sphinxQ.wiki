@@ -20,6 +20,8 @@ Logical group name, it can be used to with multiple files (`@name`). This will b
     /# @name sample Sample functions to demonstrate the usage of tags for document generation
     /# @package example
 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/package-index.png)
+
 ### @desc
 
 Explanation of the function, package, parameters etc. it will be used as paragraph when the documents are generated. Any comment without any tag will also be considered as `@desc`.
