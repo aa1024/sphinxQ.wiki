@@ -10,6 +10,9 @@ Title of the documented page that will be displayed as a link on the main index 
 
     /# @name sample Sample functions to demonstrate the usage of tags for document generation
 
+![](sphinxQ/source/resources/images/wiki/name.png)
+ 
+
 ### @package
 
 Logical group name, it can be used to with multiple files (`@name`). This will be used for grouping the various @name under the same `@package` name on the index page.
