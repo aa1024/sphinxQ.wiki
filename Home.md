@@ -10,7 +10,7 @@ Title of the documented page that will be displayed as a link on the main index 
 
     /# @name sample Sample functions to demonstrate the usage of tags for document generation
 
-![](sphinxQ/source/resources/images/wiki/name.png?raw=true)
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/name.png)
  
 
 ### @package
