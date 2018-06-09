@@ -1,4 +1,4 @@
-### Welcome to the sphinxQ wiki!
+### Welcome to the sphinx[Q] wiki!
 
 ## Tags
 
