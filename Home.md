@@ -31,6 +31,7 @@ or
 
     /# Stores the trades
 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/desc.png)
 
 @function
 
@@ -39,6 +40,7 @@ Name of the function displayed as document section title. The rest of the conten
     /# @function foo A sample function to generate 
     /#. an inline table for input parameter dictionary
 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/function.png)
 
 @code
 
@@ -46,6 +48,7 @@ Literal code block to be displayed on the generated documents.
 
     /# @code show dict
 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/code.png)
 
 @eval
 
@@ -53,6 +56,7 @@ The code after this tag will be executed and output will be shown on the generat
 
     /# @code-eval " func2[2;3] = ", string 2+3
 
+![](https://github.com/aa1024/sphinxQ/blob/master/source/resources/images/wiki/eval.png)
 
 @param
 
